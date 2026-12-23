@@ -19,6 +19,10 @@ dieses Rechners. Handys im selben WLAN können ihn direkt scannen.
 | `npm run build` | Typprüfung und Build nach `dist/` |
 | `npm run preview` | Build lokal ansehen |
 
+Jeder Push auf `main` testet, baut und veröffentlicht die App auf GitHub Pages
+(`.github/workflows/pages.yml`). Dafür muss in den Repo-Einstellungen unter „Pages“ als Quelle
+„GitHub Actions“ gewählt sein, sonst liefert GitHub den ungebauten Quellcode aus.
+
 `dist/` läuft auf jedem statischen Hoster, auch in einem Unterordner. Mit HTTPS bleibt auf den Handys
 zusätzlich der Bildschirm an.
 
